@@ -1,0 +1,9 @@
+# Step08_Bit_Manipulation
+
+Solutions for this step go here. Naming convention: problem_name.py
+
+Each file should have:
+- Problem link (comment at top)
+- Brute force approach (if applicable)
+- Optimal approach
+- Time & Space complexity
